@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioCoach by NeuroNova</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav><div class="wrap">
+<b>BioCoach</b>
+<ul id="links">
+<li><a href="#idea">The idea</a></li><li><a href="#demo">Try it</a></li><li><a href="#gear">The gear</a></li><li><a href="#how">How it works</a></li><li><a href="#trust">Privacy</a></li><li><a href="#plan">Plan</a></li>
+</ul>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+</div></nav>
+
+<header class="dark"><section><div class="wrap hero">
+<div>
+<p class="eyebrow">NEURONOVA · UNIVERSITY CONCEPT PROJECT</p>
+<h1>BioCoach</h1>
+<p style="font-size:24px">Training clothes that notice when tiredness changes the way you move.</p>
+<a class="btn" href="#demo">Try the demo</a>
+</div>
+<svg viewBox="0 0 720 860" role="img" aria-label="Runner with sensor points">
+<polyline points="0,790 120,790 145,770 170,812 195,790 330,790 352,720 378,840 402,790 560,790 585,765 612,815 640,790 720,790" fill="none" stroke="#1E8C86" stroke-width="5"/>
+<g stroke="#F4F2ED" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"><polyline points="420,180 340,390"/><polyline points="410,210 300,250 250,350"/><polyline points="410,210 500,310 600,270"/><polyline points="340,390 480,480 450,660 510,675"/><polyline points="340,390 270,540 120,590 95,530"/><circle cx="448" cy="105" r="52"/></g>
+<g fill="#FF5A36"><circle cx="410" cy="210" r="18"/><circle cx="340" cy="390" r="24"/><circle cx="480" cy="480" r="18"/><circle cx="270" cy="540" r="18"/><circle cx="450" cy="660" r="14"/><circle cx="120" cy="590" r="14"/></g>
+</svg>
+</div></section></header>
+
+<section id="idea"><div class="wrap reveal">
+<p class="eyebrow">THE IDEA</p>
+<h2>Your watch knows your pace. It knows much less about your form.</h2>
+<div class="grid">
+<div class="col"><h3>The gap</h3><p class="muted">Most fitness apps count distance, speed and heart rate. They rarely show how your movement changes as you tire.</p></div>
+<div class="col"><h3>Our answer</h3><p class="muted">BioCoach puts muscle and motion sensors into sportswear and uses AI to spot those changes.</p></div>
+<div class="col"><h3>Who it is for</h3><p class="muted">Runners, lifters, triathletes, and the coaches who watch several people at once.</p></div>
+</div>
+</div></section>
+
+<section id="demo" class="dark"><div class="wrap reveal">
+<p class="eyebrow">TRY IT</p>
+<h2>Watch a muscle get tired</h2>
+<div class="demo">
+<label for="fatigue">Drag to add fatigue</label>
+<input type="range" id="fatigue" min="0" max="100" value="10">
+<canvas id="wave" role="img" aria-label="Simulated muscle signal that grows taller and slower with fatigue"></canvas>
+<div class="stats">
+<div><span class="muted">Fatigue setting</span><b id="level"></b></div>
+<div><span class="muted">Signal strength</span><b id="amp"></b></div>
+<div><span class="muted">Signal speed</span><b id="freq"></b></div>
+</div>
+<p id="status" role="status"></p>
+<p class="muted" style="margin-top:14px;font-size:15px">Simulation for illustration only. These are not sensor readings or medical advice.</p>
+</div>
+</div></section>
+
+<section id="gear"><div class="wrap reveal">
+<p class="eyebrow">THE GEAR</p>
+<h2 id="gearTitle">Compression top for the upper body</h2>
+<div class="toggle"><button data-g="top" aria-pressed="true">Top</button><button data-g="shorts" aria-pressed="false">Shorts</button></div>
+<img id="garment" src="top.jpg" alt="Labelled sketch of the BioCoach compression top with hub and sensors">
+<p class="muted" id="gearText" style="margin-top:16px"></p>
+</div></section>
+
+<section id="how" class="dark"><div class="wrap reveal">
+<p class="eyebrow">HOW IT WORKS</p>
+<h2>From warm-up to warning</h2>
+<div class="grid">
+<div class="col"><h3>1 · Warm up</h3><p class="muted">A 30-second calibration adjusts to sensor position and sweat, and records how you move while fresh.</p></div>
+<div class="col"><h3>2 · Train</h3><p class="muted">Fabric sEMG pads track muscle effort and 9-axis motion sensors track movement.</p></div>
+<div class="col"><h3>3 · Alert</h3><p class="muted">Your phone does the heavy processing. If effort rises while movement gets worse, you get a warning.</p></div>
+</div>
+</div></section>
+
+<section id="trust"><div class="wrap reveal">
+<p class="eyebrow">PRIVACY, SAFETY AND FAIRNESS</p>
+<h2>Trust has to be earned</h2>
+<div class="grid">
+<div class="col"><h3>Your data stays yours</h3><p class="muted">You decide when recording happens. We plan to process data on the phone where possible.</p></div>
+<div class="col"><h3>Test before we trust it</h3><p class="muted">The AI can miss or misread a movement. Feedback is not medical advice.</p></div>
+<div class="col"><h3>Different bodies</h3><p class="muted">Testing should cover body types, ages, fitness levels and abilities.</p></div>
+</div>
+</div></section>
+
+<section id="plan" class="dark"><div class="wrap reveal">
+<p class="eyebrow">R&amp;D ROADMAP</p>
+<h2>Six weeks to a working demo</h2>
+<div class="grid">
+<div class="col"><h3>Week 1</h3><p class="muted">Research and design</p></div>
+<div class="col"><h3>Weeks 2–3</h3><p class="muted">Prototype and data collection</p></div>
+<div class="col"><h3>Weeks 4–5</h3><p class="muted">Model training and calibration</p></div>
+<div class="col"><h3>Week 6</h3><p class="muted">Pilot tests, demo and report</p></div>
+</div>
+</div></section>
+
+<footer class="dark"><section><div class="wrap grid">
+<div><h3>NeuroNova</h3><p class="muted">BioCoach is a student concept and is not a product on sale.</p></div>
+</div></section></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
