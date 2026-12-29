@@ -57,15 +57,49 @@
 </div>
 </div></section>
 
-<section id="app"><div class="wrap reveal">
-<p class="eyebrow">THE APP</p>
-<h2>Your form, live on your phone</h2>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,360px));justify-content:center;align-items:start">
-<figure><img src="app-live.png" alt="App screen showing sensor status, form score, asymmetry, cadence and a fatigue drift chart" style="width:100%;border-radius:12px"><figcaption class="muted" style="margin-top:10px">Live view: form score and drift from your baseline.</figcaption></figure>
-<figure><img src="app-alert.png" alt="App screen showing a vibration alert and an AI correction for a dropping right hip" style="width:100%;border-radius:12px"><figcaption class="muted" style="margin-top:10px">Alert: a vibration, a clear fix and a technique video.</figcaption></figure>
+<section id="app" style="padding-top:0">
+<style>
+.alex{position:relative;min-height:720px;display:flex;align-items:center;color:#F4F2ED;background:linear-gradient(90deg,rgba(15,27,36,.92) 0,rgba(15,27,36,.75) 40%,rgba(15,27,36,0) 65%),url(runner.jpg) 65% center/cover;margin-bottom:64px}
+.alex .wrap{width:100%}
+.alex h2,.alex h3,.alex .wrap p{max-width:440px}
+.alex .eyebrow{color:#FF7A57}
+.alex .credit{position:absolute;right:14px;bottom:10px;font-size:13px;background:rgba(15,27,36,.7);padding:3px 8px;border-radius:4px}
+.story{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center}
+.story.three{grid-template-columns:1fr 1.3fr 1fr}
+.story+.story{margin-top:64px}
+.story img{display:block;width:100%;height:auto;margin:auto}
+.story p+p{margin-top:18px}
+.story .phone{max-width:320px}
+@media (max-width:860px){.story,.story.three{grid-template-columns:1fr}
+.alex{min-height:0;align-items:flex-end;padding:105% 0 48px;background:linear-gradient(180deg,rgba(15,27,36,0) 35%,rgba(15,27,36,.95) 70%),url(runner.jpg) 70% top/auto 125vw no-repeat #0F1B24}}
+</style>
+<div class="alex">
+<div class="wrap">
+<p class="eyebrow">THE APP IN USE</p>
+<h2>A 40-minute outdoor run with Alex</h2>
+<h3>Alex, 42</h3>
+<p>Recreational runner who runs 3–4 times a week. He wants to improve his performance and prevent injuries. He tracks pace and heart rate but cannot monitor his running technique, and often doesn't notice when fatigue affects his movement.</p>
 </div>
-<p style="text-align:center"><a class="btn" href="https://www.figma.com/make/uZAdmE2krsRsnHiEb4qaIm/Adaptive-Biomechanics-Coach?t=E8IMRtexP70eEZQB-0" target="_blank" rel="noopener">Open the prototype</a></p>
-<p class="muted" style="text-align:center;margin-top:12px;font-size:15px">Design prototype with sample data.</p>
+<span class="credit">Photo: Pixabay</span>
+</div>
+<div class="wrap reveal">
+<div class="story">
+<div>
+<p><b>Preparation:</b> Alex puts on BioCoach smart clothing, connects the sensor hub and opens the app.</p>
+<p><b>Calibration:</b> During a 30-second warm-up, BioCoach establishes his personal movement baseline.</p>
+<p><b>Training:</b> Sensors continuously monitor muscle activity, posture, cadence, impact and left/right symmetry.</p>
+</div>
+<img class="phone" src="phone-live.png" alt="Phone showing the live view with form score, asymmetry, cadence and a fatigue drift chart">
+</div>
+<div class="story three">
+<img src="watch.png" alt="Smartwatch notification: your right hip is dropping as you tire" style="max-width:230px">
+<div>
+<p><b>Fatigue detection:</b> As Alex gets tired, AI detects increasing right-side loading and changes in his running technique.</p>
+<p><b>Real-time feedback:</b> Alex receives a vibration alert and a smartphone notification with suggestions to adjust his movement.</p>
+<p><b>Session analysis:</b> After running, he reviews his form score, fatigue trends and asymmetry data, and receives recommendations for future training.</p>
+</div>
+<img class="phone" src="phone-report.png" alt="Phone showing the post-session report and upcoming workouts">
+</div>
 </div></section>
 
 <section id="demo" class="dark"><div class="wrap reveal">
